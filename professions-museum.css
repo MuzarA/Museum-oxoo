@@ -1,0 +1,171 @@
+/* Стиль музея для страницы профессий */
+body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f7f6f0;
+  color: #333;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+.prof-header {
+  background-color: #1f3e4f;
+  color: #f7f6f0;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.prof-title {
+  font-size: 36px;
+  margin: 0;
+  letter-spacing: 2px;
+}
+
+.prof-nav {
+  margin-top: 20px;
+}
+
+.prof-nav .prof-button {
+  display: inline-block;
+  margin: 5px 10px;
+  padding: 12px 25px;
+  background-color: #f7f6f0;
+  color: #1f3e4f;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.prof-nav .prof-button:hover {
+  background-color: #e0e0d4;
+}
+
+/* Hero секция */
+.prof-hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.prof-hero-title {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.prof-hero-text {
+  font-size: 18px;
+  margin-bottom: 30px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.prof-hero-img {
+  max-width: 70%;
+  border: 10px solid #d4d4c2;
+  border-radius: 5px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+/* Секция профессий */
+.prof-values {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #f0f0e6;
+}
+
+.prof-section-title {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.prof-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.prof-card {
+  background-color: #fdfaf0;
+  padding: 25px;
+  width: 260px;
+  border: 2px solid #d4d4c2;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.prof-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.prof-card-title {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.prof-card-text {
+  font-size: 16px;
+}
+
+/* Галерея */
+.prof-gallery-section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.prof-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+}
+
+.prof-gallery-item {
+  max-width: 300px;
+  text-align: center;
+}
+
+.prof-gallery-img {
+  width: 100%;
+  border: 5px solid #d4d4c2;
+  border-radius: 5px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.prof-gallery-img:hover {
+  transform: scale(1.05);
+}
+
+.prof-gallery-caption {
+  margin-top: 10px;
+  font-style: italic;
+  font-size: 14px;
+  color: #5a5a3c;
+}
+
+/* Цитата */
+.prof-quote {
+  padding: 50px 20px;
+  text-align: center;
+  font-style: italic;
+  font-size: 22px;
+  background-color: #fdfaf0;
+  color: #5a5a3c;
+  border-left: 6px solid #d4d4c2;
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+/* Footer */
+.prof-footer {
+  padding: 30px;
+  text-align: center;
+  background-color: #1f3e4f;
+  color: #f7f6f0;
+}

@@ -1,0 +1,128 @@
+/* Общие стили */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f0f7f0;
+  color: #333;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+.cleanup-header {
+  background-color: #2e7d32;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.cleanup-header h1 {
+  font-size: 36px;
+  margin: 0;
+}
+
+.cleanup-nav {
+  margin-top: 20px;
+}
+
+.cleanup-button {
+  display: inline-block;
+  padding: 12px 25px;
+  margin: 5px;
+  background-color: white;
+  color: #2e7d32;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.cleanup-button:hover {
+  background-color: #d4edda;
+}
+
+/* Hero секция */
+.cleanup-hero {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #e8f5e9;
+}
+
+.cleanup-hero-title {
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+.cleanup-hero-text {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+}
+
+.cleanup-hero-img {
+  max-width: 80%;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Секции */
+.cleanup-section-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #2e7d32;
+}
+
+.cleanup-event, .cleanup-volunteers, .cleanup-results {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #fff;
+  margin-bottom: 20px;
+}
+
+.cleanup-event p, .cleanup-volunteers p, .cleanup-results p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 20px auto;
+}
+
+/* Галерея */
+.cleanup-gallery-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.cleanup-gallery-items img {
+  width: 300px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.cleanup-gallery-items img:hover {
+  transform: scale(1.05);
+}
+
+/* Цитата */
+.cleanup-quote {
+  padding: 50px 20px;
+  text-align: center;
+  font-style: italic;
+  font-size: 22px;
+  color: #1b5e20;
+  background-color: #fff;
+  border-left: 6px solid #2e7d32;
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+/* Footer */
+.cleanup-footer {
+  padding: 30px;
+  text-align: center;
+  background-color: #2e7d32;
+  color: white;
+}

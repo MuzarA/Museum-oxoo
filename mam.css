@@ -1,0 +1,128 @@
+/* Общие стили */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff8f2;
+  color: #333;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+.mom-header {
+  background-color: #ff7f50;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.mom-header h1 {
+  font-size: 36px;
+  margin: 0;
+}
+
+.mom-nav {
+  margin-top: 20px;
+}
+
+.mom-button {
+  display: inline-block;
+  padding: 12px 25px;
+  margin: 5px;
+  background-color: white;
+  color: #ff7f50;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.mom-button:hover {
+  background-color: #ffe0d1;
+}
+
+/* Hero секция */
+.mom-hero {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #fff0e6;
+}
+
+.mom-hero-title {
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+.mom-hero-text {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+}
+
+.mom-hero-img {
+  max-width: 80%;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Секции истории */
+.mom-section-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+  text-align: center;
+  color: #ff7f50;
+}
+
+.mom-childhood, .mom-lessons, .mom-memories, .mom-inspiration {
+  padding: 50px 20px;
+  text-align: center;
+  background-color: #fff;
+  margin-bottom: 20px;
+}
+
+.mom-childhood p, .mom-lessons p, .mom-memories p, .mom-inspiration p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 20px auto;
+}
+
+/* Галерея */
+.mom-gallery-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.mom-gallery-items img {
+  width: 300px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.mom-gallery-items img:hover {
+  transform: scale(1.05);
+}
+
+/* Цитата */
+.mom-quote {
+  padding: 50px 20px;
+  text-align: center;
+  font-style: italic;
+  font-size: 22px;
+  color: #a64d39;
+  background-color: #fff;
+  border-left: 6px solid #ff7f50;
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+/* Footer */
+.mom-footer {
+  padding: 30px;
+  text-align: center;
+  background-color: #ff7f50;
+  color: white;
+}

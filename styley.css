@@ -1,0 +1,163 @@
+/* Общие стили */
+body {
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fffdf5;
+  color: #333;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+  background-color: #ff8c42;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+  letter-spacing: 1px;
+}
+
+nav {
+  margin-top: 20px;
+}
+
+nav .button {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: white;
+  color: #ff8c42;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+nav .button:hover {
+  background-color: #ffe0cc;
+}
+
+/* Hero секция */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #fff3e6;
+}
+
+.hero h2 {
+  font-size: 38px;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.hero-img {
+  max-width: 80%;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+}
+
+/* Секция ценностей */
+.values {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.values h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  background-color: #fff0e6;
+  padding: 25px;
+  width: 260px;
+  border-radius: 15px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.2);
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 16px;
+}
+
+/* Секция активности / галерея */
+.activities {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #fff3e6;
+}
+
+.activities h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.activities p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.activity-gallery {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.activity-gallery img {
+  width: 300px;
+  border-radius: 15px;
+  transition: 0.3s;
+}
+
+.activity-gallery img:hover {
+  transform: scale(1.05);
+}
+
+/* Цитата */
+.quote {
+  padding: 50px 20px;
+  background-color: #ffffff;
+  text-align: center;
+  font-style: italic;
+  font-size: 24px;
+  color: #555;
+}
+
+/* Footer */
+footer {
+  padding: 20px;
+  text-align: center;
+  background-color: #ff8c42;
+  color: white;
+}

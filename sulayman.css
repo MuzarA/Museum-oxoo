@@ -1,0 +1,172 @@
+/* Общие стили */
+body {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f9f7f2;
+  color: #333;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+.sulaiman-header {
+  background-color: #6a4f3c;
+  color: #fff;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.sulaiman-title {
+  font-size: 36px;
+  margin: 0;
+  letter-spacing: 1px;
+}
+
+.sulaiman-nav {
+  margin-top: 20px;
+}
+
+.sulaiman-button {
+  display: inline-block;
+  padding: 12px 25px;
+  background-color: #fff;
+  color: #6a4f3c;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.sulaiman-button:hover {
+  background-color: #f1e7dc;
+}
+
+/* Hero секция */
+.sulaiman-hero {
+  text-align: center;
+  padding: 60px 20px;
+  background-color: #f2ece3;
+}
+
+.sulaiman-hero-title {
+  font-size: 34px;
+  margin-bottom: 20px;
+}
+
+.sulaiman-hero-text {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto 30px auto;
+}
+
+.sulaiman-hero-img {
+  max-width: 80%;
+  border-radius: 10px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Секция истории */
+.sulaiman-history {
+  padding: 60px 20px;
+  background-color: #fff;
+  text-align: center;
+}
+
+.sulaiman-history h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.sulaiman-history p {
+  font-size: 18px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Секция экспонатов */
+.sulaiman-exhibits {
+  padding: 60px 20px;
+  text-align: center;
+  background-color: #f2ece3;
+}
+
+.sulaiman-section-title {
+  font-size: 32px;
+  margin-bottom: 40px;
+}
+
+.sulaiman-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.sulaiman-card {
+  background-color: #fff;
+  padding: 25px;
+  width: 260px;
+  border-radius: 12px;
+  text-align: center;
+  transition: 0.3s;
+}
+
+.sulaiman-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+.sulaiman-card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.sulaiman-card p {
+  font-size: 16px;
+}
+
+/* Галерея */
+.sulaiman-gallery {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.sulaiman-gallery-items {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.sulaiman-gallery-items img {
+  width: 300px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+.sulaiman-gallery-items img:hover {
+  transform: scale(1.05);
+}
+
+/* Цитата */
+.sulaiman-quote {
+  padding: 50px 20px;
+  text-align: center;
+  font-style: italic;
+  font-size: 22px;
+  color: #5a4f3c;
+  background-color: #fff;
+  border-left: 6px solid #6a4f3c;
+  margin: 20px auto;
+  max-width: 800px;
+}
+
+/* Footer */
+.sulaiman-footer {
+  padding: 30px;
+  text-align: center;
+  background-color: #6a4f3c;
+  color: #fff;
+}
